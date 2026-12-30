@@ -87,7 +87,7 @@ struct LogState {
                APP_NAME + ".log") {}
 #else
         // platformdirs' user_log_dir("fella", appauthor=False) on Linux: $XDG_STATE_HOME/fella/log/.
-        : file(QStandardPaths::writableLocation(QStandardPaths::GenericStateLocation) + "/" +
+        : file(QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + "/" +
                APP_NAME + "/log/" + APP_NAME + ".log") {}
 #endif
 };
