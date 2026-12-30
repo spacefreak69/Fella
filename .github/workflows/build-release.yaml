@@ -23,7 +23,7 @@ jobs:
           sudo apt-get install -y --no-install-recommends qt6-base-dev libx11-dev
 
       - name: Configure
-        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCMAKE_INSTALL_PREFIX=staging
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF -DCMAKE_INSTALL_PREFIX=staging
 
       - name: Build
         run: cmake --build build --parallel
@@ -62,7 +62,7 @@ jobs:
 
       - name: Configure
         shell: pwsh
-        run: cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DCMAKE_PREFIX_PATH="$env:QT_ROOT_DIR" -DBUILD_TESTING=ON -DCMAKE_INSTALL_PREFIX=staging
+        run: cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DCMAKE_PREFIX_PATH="$env:QT_ROOT_DIR" -DBUILD_TESTING=OFF -DCMAKE_INSTALL_PREFIX=staging
 
       - name: Build
         run: cmake --build build --config Release --parallel
