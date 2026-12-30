@@ -1,0 +1,4 @@
+#include <windows.h>
+
+IDI_ICON1 ICON "fella.ico"
+1 24 "fella.manifest"

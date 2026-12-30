@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="colors/red.png">../colors/red.png</file>
+        <file alias="colors/green.png">../colors/green.png</file>
+        <file alias="colors/blue.png">../colors/blue.png</file>
+        <file alias="colors/white.png">../colors/white.png</file>
+        <file alias="colors/slate.png">../colors/slate.png</file>
+        <file alias="colors/pink.png">../colors/pink.png</file>
+        <file alias="fella.ico">../icon.ico</file>
+    </qresource>
+</RCC>

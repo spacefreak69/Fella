@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=fella
+Comment=A small, sliding desktop pet
+Exec=fella
+Icon=fella
+Terminal=false
+Categories=Game;Utility;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
